@@ -19,7 +19,7 @@
     }
   },
   "dependencies": {
-    "@nuxt/ui": "^4.11.2",
+    "@nuxt/ui": "^4.13.3",
     "@nuxtjs/sitemap": "^8.5.1",
     "minimist": "^1.2.8",
     "nuxt-gtag": "^5.0.0",
